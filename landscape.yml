@@ -1675,6 +1675,12 @@ categories:
             repo_url: https://github.com/Aider-AI/aider
             description: "aider is AI pair programming in your terminal"
           - item:
+            name: Astron Agent
+            homepage_url: https://astron.ai/
+            logo: iflytek-astron-agent.svg
+            repo_url: https://github.com/iflytek/astron-agent
+            description: "Enterprise-grade, commercial-friendly agentic workflow platform for building production-ready intelligent agents with workflow orchestration, tool integration, RPA automation, and team collaboration."
+          - item:
             name: Cline
             homepage_url: https://github.com/cline/cline
             logo: cline.png
