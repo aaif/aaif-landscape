@@ -61,10 +61,20 @@ categories:
             logo: akamai-technologies-inc.svg
             crunchbase: https://www.crunchbase.com/organization/akamai-technologies
           - item:
+            name: "ALIBABA.COM CHINA LIMITED"
+            homepage_url: "https://alibaba-inc.com"
+            logo: "alibaba-com-china-limited-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/alibaba-2826
+          - item:
             name: American Express
             homepage_url: https://www.americanexpress.com/
             logo: american-express.svg
             crunchbase: https://www.crunchbase.com/organization/american-express
+          - item:
+            name: "Ant Group Co., Ltd."
+            homepage_url: "https://antgroup.com"
+            logo: "ant-group-co-ltd-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/ant-group
           - item:
             name: Arcade
             homepage_url: https://arcade.dev/
@@ -91,11 +101,6 @@ categories:
             logo: datadog-inc.svg
             crunchbase: https://www.crunchbase.com/organization/datadog
           - item:
-            name: Diagrid
-            homepage_url: https://www.diagrid.io/
-            logo: diagrid.svg
-            crunchbase: https://www.crunchbase.com/organization/diagrid
-          - item:
             name: Docker, Inc.
             homepage_url: https://www.docker.com/
             logo: docker-inc.svg
@@ -115,6 +120,16 @@ categories:
             homepage_url: https://www.f5.com/
             logo: f5-inc.svg
             crunchbase: https://www.crunchbase.com/organization/f5-networks
+          - item:
+            name: "Gates Foundation"
+            homepage_url: "https://gatesfoundation.org"
+            logo: "gates-foundation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/bill-and-melinda-gates-foundation
+          - item:
+            name: "Genesys"
+            homepage_url: "https://genesys.com"
+            logo: "genesys-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/genesys
           - item:
             name: GoDaddy Operating Company, LLC
             homepage_url: https://www.godaddy.com/
@@ -162,6 +177,21 @@ categories:
             logo: lenovo.svg
             crunchbase: https://www.crunchbase.com/organization/lenovo
           - item:
+            name: "MongoDB Inc"
+            homepage_url: "https://mongodb.com"
+            logo: "mongodb-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mongodb-inc
+          - item:
+            name: "Nokia Solutions and Networks Oy"
+            homepage_url: "https://nsn.com"
+            logo: "nokia-solutions-and-networks-oy-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nokia-networks
+          - item:
+            name: "Nutanix, Inc."
+            homepage_url: "https://nutanix.com"
+            logo: "nutanix-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nutanix
+          - item:
             name: Okta Inc.
             homepage_url: https://www.okta.com/
             logo: okta-inc.svg
@@ -173,10 +203,20 @@ categories:
             twitter: https://twitter.com/oraclecloud
             crunchbase: https://www.crunchbase.com/organization/oracle
           - item:
+            name: "Qualcomm Technologies, Inc."
+            homepage_url: "https://qualcomm.com"
+            logo: "qualcomm-technologies-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/qualcomm
+          - item:
             name: Red Hat, Inc.
             homepage_url: https://www.redhat.com/
             logo: red-hat-inc.svg
             crunchbase: https://www.crunchbase.com/organization/red-hat
+          - item:
+            name: "Royal Bank of Canada"
+            homepage_url: "https://rbc.com"
+            logo: "royal-bank-of-canada-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/royal-bank-of-canada-fb33
           - item:
             name: Runlayer
             homepage_url: https://runlayer.com/
@@ -229,6 +269,11 @@ categories:
             logo: tetrate-io.svg
             crunchbase: https://www.crunchbase.com/organization/tetrate
           - item:
+            name: "The Constant Company, LLC / Vultr"
+            homepage_url: "https://vultr.com"
+            logo: "the-constant-company-llc-vultr-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/vultr
+          - item:
             name: Tron Tech Limited
             homepage_url: https://trondao.org/
             logo: tron-tech-limited.svg
@@ -244,6 +289,21 @@ categories:
             logo: uipath-inc.svg
             crunchbase: https://www.crunchbase.com/organization/uipath
           - item:
+            name: "Vercel"
+            homepage_url: "https://vercel.com"
+            logo: "vercel-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/vercel
+          - item:
+            name: "Visa Inc."
+            homepage_url: "https://visa.com"
+            logo: "visa-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/visa
+          - item:
+            name: "Wells Fargo Bank, N.A."
+            homepage_url: "https://wellsfargo.com"
+            logo: "wells-fargo-bank-n-a-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/wells-fargo-bank
+          - item:
             name: Workato
             homepage_url: https://www.workato.com/
             logo: workato.svg
@@ -253,6 +313,11 @@ categories:
             homepage_url: https://www.worldpay.com/
             logo: worldpay-llc.svg
             crunchbase: https://www.crunchbase.com/organization/worldpay
+          # Active members without a landscape logo; confirm publication before enabling.
+          # - item:
+          #   name: "Adobe Inc."
+          # - item:
+          #   name: "Apple Inc."
       - name: Silver
         items:
           - item:
@@ -261,10 +326,20 @@ categories:
             logo: 1password.svg
             crunchbase: https://www.crunchbase.com/organization/1password
           - item:
+            name: "Action State Group, Inc."
+            homepage_url: "https://actionstate.ai"
+            logo: "action-state-group-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/action-state
+          - item:
+            name: "AEON"
+            homepage_url: "https://aeon.xyz"
+            logo: "aeon-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/aeon-aafc
+          - item:
             name: AG2
             homepage_url: https://ag2.ai/
             logo: ag2.svg
-            crunchbase: https://www.crunchbase.com/organization/ag2
+            crunchbase: https://www.crunchbase.com/organization/ag2-e36f
           - item:
             name: Agent Field
             homepage_url: https://agentfield.ai/
@@ -274,16 +349,12 @@ categories:
             name: AI Robotix
             homepage_url: https://airobotix.com/
             logo: ai-robotix.svg
-          - item:
-            name: AIERA Inc
-            homepage_url: https://aiera.com/
-            logo: aiera-inc.svg
-            crunchbase: https://www.crunchbase.com/organization/aiera-inc
+            crunchbase: https://www.crunchbase.com/organization/airobotix
           - item:
             name: Airbyte
             homepage_url: https://airbyte.com/
             logo: airbyte.svg
-            crunchbase: https://www.crunchbase.com/organization/airbyte
+            crunchbase: https://www.crunchbase.com/organization/airbyte-b3bb
           - item:
             name: Alice
             homepage_url: https://alice.io/
@@ -292,6 +363,7 @@ categories:
             name: AlloIA
             homepage_url: https://alloia.com/
             logo: alloia.svg
+            crunchbase: https://www.crunchbase.com/organization/alloia
           - item:
             name: Alpic
             homepage_url: https://alpic.io/
@@ -301,6 +373,7 @@ categories:
             name: Alterion AI
             homepage_url: https://alterion.ai/
             logo: alterion-ai.svg
+            crunchbase: https://www.crunchbase.com/organization/alterion
           - item:
             name: AltLayer
             homepage_url: https://altlayer.io/
@@ -317,10 +390,30 @@ categories:
             logo: apollo-graphql.svg
             crunchbase: https://www.crunchbase.com/organization/apollo-graphql
           - item:
+            name: "AppViewX"
+            homepage_url: "https://appviewx.com"
+            logo: "appviewx-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/appviewx
+          - item:
+            name: "Arkhai"
+            homepage_url: "https://arkhai.io"
+            logo: "arkhai.svg"
+            crunchbase: https://www.crunchbase.com/organization/arkhai
+          - item:
+            name: "Asana"
+            homepage_url: "https://asana.com"
+            logo: "asana-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/asana
+          - item:
             name: ASAPP
             homepage_url: https://www.asapp.com/
             logo: asapp.svg
             crunchbase: https://www.crunchbase.com/organization/asapp
+          - item:
+            name: "AT&T Services, Inc."
+            homepage_url: "https://att.com"
+            logo: "at-t-services-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/at-t
           - item:
             name: Atlassian US, Inc
             homepage_url: https://www.atlassian.com/
@@ -330,6 +423,7 @@ categories:
             name: Autonomous Security LTD
             homepage_url: https://go.mcptotal.io/
             logo: autonomous-security-ltd.svg
+            crunchbase: https://www.crunchbase.com/organization/mcptotal
           - item:
             name: Avaya LLC
             homepage_url: https://www.avaya.com/
@@ -346,14 +440,45 @@ categories:
             logo: bluerock-security.svg
             crunchbase: https://www.crunchbase.com/organization/bluerock-io
           - item:
+            name: "Boomi LP"
+            homepage_url: "https://boomi.com"
+            logo: "boomi-lp-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/boomi
+          - item:
+            name: "Bread Financial Payments, Inc."
+            homepage_url: "https://breadfinancial.com"
+            logo: "bread-financial-payments-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/bread-financial-4373
+          - item:
             name: BrightQuery
             homepage_url: https://brightquery.com/
             logo: brightquery.svg
             crunchbase: https://www.crunchbase.com/organization/brightquery
           - item:
+            name: "Buoyant, Inc."
+            homepage_url: "https://buoyant.io"
+            logo: "buoyant-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/buoyant
+          - item:
             name: Capsule Security
             homepage_url: https://capsulesecurity.com/
             logo: capsule-security.svg
+            crunchbase: https://www.crunchbase.com/organization/capsule-security
+          - item:
+            name: "Causely"
+            homepage_url: "https://causely.ai"
+            logo: "causely-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/causely-509c
+          - item:
+            name: "CData Software"
+            homepage_url: "https://cdata.com"
+            logo: "cdata-software-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/cdata-software
+          - item:
+            name: "Celestica"
+            homepage_url: "https://celestica.com"
+            logo: "celestica-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/celestica
           - item:
             name: Cequence
             homepage_url: https://www.cequence.ai/
@@ -365,20 +490,35 @@ categories:
             logo: chainopera.svg
             crunchbase: https://www.crunchbase.com/organization/chainopera-ai
           - item:
-            name: Chronosphere, Inc.
-            homepage_url: https://chronosphere.io/
-            logo: chronosphere-member.svg
-            crunchbase: https://www.crunchbase.com/organization/chronosphere
+            name: "Citiri"
+            homepage_url: "https://citiri.com"
+            logo: "citiri-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/citiri
+          - item:
+            name: "CIX Technology"
+            homepage_url: "https://cixtech.com"
+            logo: "cix-technology-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/this-core-technology
           - item:
             name: Clutch Security
             homepage_url: https://clutchsecurity.com/
             logo: clutch-security.svg
             crunchbase: https://www.crunchbase.com/organization/clutch-security
           - item:
+            name: "Coder"
+            homepage_url: "https://coder.com"
+            logo: "coder-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/coder
+          - item:
             name: Concord
             homepage_url: https://www.concordusa.com/
             logo: concord.svg
             crunchbase: https://www.crunchbase.com/organization/concord-usa
+          - item:
+            name: "Coocon"
+            homepage_url: "https://coocon.net"
+            logo: "coocon-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/coocon
           - item:
             name: Corridor
             homepage_url: https://corridor.io/
@@ -390,15 +530,30 @@ categories:
             logo: cosmonic.svg
             crunchbase: https://www.crunchbase.com/organization/cosmonic
           - item:
+            name: "CredoAI"
+            homepage_url: "https://credo.ai"
+            logo: "credoai-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/credo-ai
+          - item:
             name: Danal Co. Ltd
             homepage_url: https://www.danal.co.kr/
             logo: danal-co-ltd.svg
             crunchbase: https://www.crunchbase.com/organization/danal
           - item:
+            name: "Dash0"
+            homepage_url: "https://dash0.com"
+            logo: "dash0-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/dash0
+          - item:
             name: Data Science Dojo
             homepage_url: https://datasciencedojo.com/
             logo: data-science-dojo.svg
             crunchbase: https://www.crunchbase.com/organization/data-science-dojo
+          - item:
+            name: "Data Storage Research, LLC d/b/a DSR Corporation"
+            homepage_url: "https://dsr-corporation.com"
+            logo: "data-storage-research-llc-d-b-a-dsr-corporation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/dsr-corporation
           - item:
             name: Dataiku
             homepage_url: https://www.dataiku.com/
@@ -410,9 +565,30 @@ categories:
             logo: datastrato.svg
             crunchbase: https://www.crunchbase.com/organization/datastrato
           - item:
+            name: "Datavant Inc"
+            homepage_url: "https://datavant.com"
+            logo: "datavant-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/datavant
+          - item:
+            name: "Datawiza"
+            homepage_url: "https://datawiza.com"
+            logo: "datawiza-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/datawiza
+          - item:
             name: Decentralization Research Center
             homepage_url: https://thedrcenter.org/
             logo: decentralization-research-center.svg
+            crunchbase: https://www.crunchbase.com/organization/decentralization-research-center
+          - item:
+            name: "Deepgram"
+            homepage_url: "https://deepgram.com"
+            logo: "deepgram-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/deepgram
+          - item:
+            name: "Dell Technologies"
+            homepage_url: "https://delltechnologies.com"
+            logo: "dell-technologies-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/dell-technologies
           - item:
             name: Denver Technologies (Warp)
             homepage_url: https://www.warp.dev/
@@ -424,18 +600,30 @@ categories:
             logo: descope.svg
             crunchbase: https://www.crunchbase.com/organization/descope
           - item:
+            name: Diagrid
+            homepage_url: https://www.diagrid.io/
+            logo: diagrid.svg
+            crunchbase: https://www.crunchbase.com/organization/diagrid
+          - item:
+            name: "EchoStar Corporation"
+            homepage_url: "https://echostar.com"
+            logo: "echostar-corporation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/echostar
+          - item:
             name: Eigen Foundation
             homepage_url: https://eigenfoundation.org/
             logo: eigen-foundation.svg
-          - item:
-            name: Elasticsearch, Inc.
-            homepage_url: https://www.elastic.co/
-            logo: elasticsearch-inc.svg
-            crunchbase: https://www.crunchbase.com/organization/elasticsearch
+            crunchbase: https://www.crunchbase.com/organization/eigen-foundation
           - item:
             name: Elgin White
             homepage_url: https://elginwhite.com/
             logo: elgin-white.svg
+            crunchbase: https://www.crunchbase.com/organization/elgin-white
+          - item:
+            name: "Entrust Corporation"
+            homepage_url: "https://entrust.com"
+            logo: "entrust-corporation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/entrust
           - item:
             name: ESET spol. s r.o.
             homepage_url: https://www.eset.com/
@@ -447,20 +635,40 @@ categories:
             logo: eve-security.svg
             crunchbase: https://www.crunchbase.com/organization/eve-security
           - item:
+            name: "Fastly, Inc."
+            homepage_url: "https://fastly.com"
+            logo: "fastly-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/fastly
+          - item:
             name: Frontegg
             homepage_url: https://frontegg.com/
             logo: frontegg.svg
             crunchbase: https://www.crunchbase.com/organization/frontegg
+          - item:
+            name: "FusionAuth"
+            homepage_url: "https://fusionauth.io"
+            logo: "fusionauth-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/fusionauth
           - item:
             name: Future of Life Institute
             homepage_url: https://futureoflife.org/
             logo: future-of-life-institute.svg
             crunchbase: https://www.crunchbase.com/organization/future-of-life-institute
           - item:
-            name: Geniez
-            homepage_url: https://geniez.ai/
-            logo: geniez.svg
-            crunchbase: https://www.crunchbase.com/organization/geniez-ai
+            name: "Galaxia Moneytree Co., Ltd."
+            homepage_url: "https://galaxiamoneytree.co.kr"
+            logo: "galaxia-moneytree-co-ltd-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/galaxia-money-tree
+          - item:
+            name: "Giant Swarm GmbH"
+            homepage_url: "https://giantswarm.io"
+            logo: "giant-swarm-gmbh-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/giant-swarm
+          - item:
+            name: "GoFundMe, Inc."
+            homepage_url: "https://gofundme.com"
+            logo: "gofundme-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/gofundme
           - item:
             name: Golf
             homepage_url: https://golf.dev/
@@ -470,6 +678,12 @@ categories:
             name: Gravitee
             homepage_url: https://www.gravitee.io/
             logo: gravitee.svg
+            crunchbase: https://www.crunchbase.com/organization/gravitee-io
+          - item:
+            name: "Guild AI"
+            homepage_url: "https://guild.ai"
+            logo: "guild-ai-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/guild-ai-86ce
           - item:
             name: Guru Technologies Inc
             homepage_url: https://www.getguru.com/
@@ -484,16 +698,27 @@ categories:
             name: Helmet Security
             homepage_url: https://helmetsecurity.com/
             logo: helmet-security.svg
+            crunchbase: https://www.crunchbase.com/organization/helmet-security
           - item:
             name: Hugging Face Inc
             homepage_url: https://huggingface.co/
             logo: hugging-face-inc.svg
             crunchbase: https://www.crunchbase.com/organization/hugging-face
           - item:
+            name: "Hush Security"
+            homepage_url: "https://hush.security"
+            logo: "hush-security-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/hush-security
+          - item:
             name: Identity Digital Inc.
             homepage_url: https://www.identity.digital/
             logo: identity-digital-inc.svg
             crunchbase: https://www.crunchbase.com/organization/identity-digital
+          - item:
+            name: "ILLUIN Technology"
+            homepage_url: "https://illuin.tech"
+            logo: "illuin-technology-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/illuin-technology
           - item:
             name: Infoblox Inc.
             homepage_url: https://www.infoblox.com/
@@ -509,6 +734,11 @@ categories:
             homepage_url: https://www.iproov.com/
             logo: iproov.svg
             crunchbase: https://www.crunchbase.com/organization/iproov
+          - item:
+            name: "iTmethods"
+            homepage_url: "https://itmethods.com"
+            logo: "itmethods-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/itmethods
           - item:
             name: Juicedata Inc
             homepage_url: https://juicefs.com/
@@ -535,9 +765,10 @@ categories:
             logo: kubermatic-gmbh.svg
             crunchbase: https://www.crunchbase.com/organization/kubermatic
           - item:
-            name: KYXSTART
-            homepage_url: https://kyxstart.com/
-            logo: kyxstart.svg
+            name: "Lablup Inc."
+            homepage_url: "https://lablup.com"
+            logo: "lablup-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/lablup
           - item:
             name: LanceDB
             homepage_url: https://lancedb.com/
@@ -559,9 +790,35 @@ categories:
             logo: mach-alliance.svg
             crunchbase: https://www.crunchbase.com/organization/mach-alliance
           - item:
+            name: "MacPaw Way Ltd"
+            homepage_url: "https://macpaw.com"
+            logo: "macpaw-way-ltd-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/macpaw
+          - item:
+            name: "Manufact (formerly mcp-use)"
+            homepage_url: "https://manufact.com"
+            logo: "manufact-formerly-mcp-use-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mcp-use
+          - item:
+            name: "Mastra"
+            homepage_url: "https://Mastra.ai"
+            logo: "mastra-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mastra-44ba
+          - item:
+            name: "MathWorks, Inc."
+            homepage_url: "https://mathworks.com"
+            logo: "mathworks-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mathworks
+          - item:
+            name: "Metorial"
+            homepage_url: "https://metorial.com"
+            logo: "metorial-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/metorial
+          - item:
             name: Mezmo
             homepage_url: https://www.mezmo.com/
             logo: mezmo.svg
+            crunchbase: https://www.crunchbase.com/organization/logdna
           - item:
             name: MindsDB
             homepage_url: https://mindsdb.com/
@@ -598,15 +855,34 @@ categories:
             logo: motherduck.svg
             crunchbase: https://www.crunchbase.com/organization/motherduck
           - item:
-            name: Natoma
-            homepage_url: https://natoma.ai/
-            logo: natoma.svg
-            crunchbase: https://www.crunchbase.com/organization/natoma
+            name: "MOXFIVE"
+            homepage_url: "https://moxfive.com"
+            logo: "moxfive-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/moxfive
+          - item:
+            name: "Naftiko"
+            homepage_url: "https://naftiko.io"
+            logo: "naftiko-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/naftiko
           - item:
             name: Neo4j, Inc.
             homepage_url: https://neo4j.com/
             logo: neo4j-inc.svg
             crunchbase: https://www.crunchbase.com/organization/neo-technology
+          - item:
+            name: "NexaScience Inc."
+            homepage_url: "https://nexascience.com"
+            logo: "nexascience-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nexascience-inc
+          - item:
+            name: "Nexus Co.,Ltd"
+            homepage_url: "https://to.nexus"
+            logo: "nexus-co-ltd-member.svg"
+          - item:
+            name: "NHN KCP Corp."
+            homepage_url: "https://kcp.co.kr"
+            logo: "nhn-kcp-corp-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nhn-kcp
           - item:
             name: NinjaTech AI Inc
             homepage_url: https://ninjatech.ai/
@@ -629,22 +905,28 @@ categories:
             crunchbase: https://www.crunchbase.com/organization/obot-ai
           - item:
             name: Ocean Security
-            homepage_url: https://oceansecurity.io/
+            homepage_url: https://ocean.security/
             logo: ocean-security.svg
+            crunchbase: https://www.crunchbase.com/organization/ocean-3b7c
           - item:
             name: Okahu Inc
             homepage_url: https://okahu.ai/
             logo: okahu-inc.svg
             crunchbase: https://www.crunchbase.com/organization/okahu
           - item:
-            name: Pallas Security
-            homepage_url: https://pallassecurity.com/
-            logo: pallas-security.svg
-            crunchbase: https://www.crunchbase.com/organization/pallas-security
+            name: "Opaque Systems Inc."
+            homepage_url: "https://opaque.co"
+            logo: "opaque-systems-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/opaque-systems
+          - item:
+            name: "Ora"
+            homepage_url: "https://ora.ai"
+            logo: "ora-member.svg"
           - item:
             name: Palma.ai
             homepage_url: https://palma.ai/
             logo: palma-ai.svg
+            crunchbase: https://www.crunchbase.com/organization/palma-ai
           - item:
             name: pgEdge
             homepage_url: https://www.pgedge.com/
@@ -656,19 +938,50 @@ categories:
             logo: playerzero.svg
             crunchbase: https://www.crunchbase.com/organization/playerzero-ai
           - item:
+            name: "Postman"
+            crunchbase: https://www.crunchbase.com/organization/postman
+            homepage_url: "https://postman.com"
+            logo: "postman-member.svg"
+          - item:
             name: Prefect
             homepage_url: https://www.prefect.io/
             logo: prefect.png
+            crunchbase: https://www.crunchbase.com/organization/prefect-technologies-inc
+          - item:
+            name: "Profound"
+            homepage_url: "https://tryprofound.com"
+            logo: "profound-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/profound-1b0a
+          - item:
+            name: "Pulumi"
+            homepage_url: "https://pulumi.com"
+            logo: "pulumi-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/pulumi-corporation
           - item:
             name: Pydantic
             homepage_url: https://pydantic.dev/
             logo: pydantic.svg
             crunchbase: https://www.crunchbase.com/organization/pydantic-services
           - item:
+            name: "Quesma"
+            homepage_url: "https://quesma.com"
+            logo: "quesma-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/quesma
+          - item:
+            name: "Rackner"
+            homepage_url: "https://rackner.com"
+            logo: "rackner-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/rackner-solutions
+          - item:
             name: Reboot Technologies Inc.
             homepage_url: https://reboot.dev/
             logo: reboot-technologies-inc.svg
             crunchbase: https://www.crunchbase.com/organization/reboot-technologies
+          - item:
+            name: "Recruitics, LLC."
+            homepage_url: "https://recruitics.com"
+            logo: "recruitics-llc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/recruitics
           - item:
             name: Render Services, Inc.
             homepage_url: https://render.com/
@@ -680,9 +993,15 @@ categories:
             logo: resolve-technology.svg
             crunchbase: https://www.crunchbase.com/organization/resolve-technology
           - item:
+            name: "Rocket Software, Inc."
+            homepage_url: "https://rocketsoftware.com"
+            logo: "rocket-software-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/rocket-software
+          - item:
             name: rocketride.ai
             homepage_url: https://rocketride.ai/
             logo: rocketride-ai.svg
+            crunchbase: https://www.crunchbase.com/organization/rocketride
           - item:
             name: RX-M, LLC
             homepage_url: https://rx-m.com/
@@ -694,6 +1013,11 @@ categories:
             logo: safe-software-inc.svg
             crunchbase: https://www.crunchbase.com/organization/safe-software
           - item:
+            name: "Savoir-faire Linux"
+            homepage_url: "https://savoirfairelinux.com"
+            logo: "savoir-faire-linux-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/savoir-faire-linux
+          - item:
             name: Scalekit
             homepage_url: https://scalekit.com/
             logo: scalekit.svg
@@ -704,10 +1028,35 @@ categories:
             logo: semiotic-ai.svg
             crunchbase: https://www.crunchbase.com/organization/semiotic-labs
           - item:
-            name: Shinkai
-            homepage_url: https://shinkai.com/
-            logo: shinkai.svg
-            crunchbase: https://www.crunchbase.com/organization/shinkai
+            name: "SerpApi LLC"
+            homepage_url: "https://serpapi.com"
+            logo: "serpapi-llc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/serpapi
+          - item:
+            name: "Silence Laboratories"
+            homepage_url: "https://silencelaboratories.com"
+            logo: "silence-laboratories-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/silence-laboratories
+          - item:
+            name: "Silver Lake"
+            homepage_url: "https://silverlake.com"
+            logo: "silver-lake-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/silver-lake
+          - item:
+            name: "Smart Energy Water"
+            homepage_url: "https://sew.ai"
+            logo: "smart-energy-water-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/smart-energy-water-sew
+          - item:
+            name: "SoftBank Corp."
+            homepage_url: "https://softbank.jp"
+            logo: "softbank-corp-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/softbank
+          - item:
+            name: "Solana Foundation"
+            homepage_url: "https://solana.org"
+            logo: "solana-foundation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/solana-foundation
           - item:
             name: Solo.io, Inc.
             homepage_url: https://www.solo.io/
@@ -719,10 +1068,19 @@ categories:
             logo: solvd.svg
             crunchbase: https://www.crunchbase.com/organization/solvd
           - item:
+            name: "Speakeasy"
+            homepage_url: "https://Speakeasy.com"
+            logo: "speakeasy-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/speakeasy-1055
+          - item:
             name: Spectro Cloud, Inc.
             homepage_url: https://www.spectrocloud.com/
             logo: spectro-cloud-inc.svg
             crunchbase: https://www.crunchbase.com/organization/spectro-cloud
+          - item:
+            name: "Spellguard"
+            homepage_url: "https://spellguard.ai"
+            logo: "spellguard-member.svg"
           - item:
             name: StackGen
             homepage_url: https://stackgen.com/
@@ -749,10 +1107,44 @@ categories:
             logo: suse-llc.svg
             crunchbase: https://www.crunchbase.com/organization/suse
           - item:
+            name: "Tenable, Inc."
+            homepage_url: "https://tenable.com"
+            logo: "tenable-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/tenable-network-security
+          - item:
             name: TensorOpera AI
             homepage_url: https://tensoropera.ai/
             logo: tensoropera-ai.svg
             crunchbase: https://www.crunchbase.com/organization/tensoropera
+          - item:
+            name: "Teradata"
+            homepage_url: "https://teradata.com"
+            logo: "teradata-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/teradata
+          - item:
+            name: "Tigera, Inc."
+            homepage_url: "https://tigera.io"
+            logo: "tigera-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/tigera
+          - item:
+            name: "Tigris Data Inc."
+            homepage_url: "https://tigrisdata.com"
+            logo: "tigris-data-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/tigris-data-inc
+          - item:
+            name: "TokenSpark"
+            homepage_url: "https://xhtoken.ai"
+            logo: "tokenspark-member.svg"
+          - item:
+            name: "Traefik Labs SAS"
+            homepage_url: "https://traefik.io"
+            logo: "traefik-labs-sas-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/containous
+          - item:
+            name: "TRAILD"
+            homepage_url: "https://traildsoftware.com"
+            logo: "traild-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/traild-2584
           - item:
             name: TrueFoundry
             homepage_url: https://www.truefoundry.com/
@@ -767,38 +1159,77 @@ categories:
             name: Ultra Security
             homepage_url: https://ultrasecurity.io/
             logo: ultra-security.svg
+            crunchbase: https://www.crunchbase.com/organization/ultra-security
           - item:
             name: USI
             homepage_url: https://usi.io/
             logo: usi.svg
             crunchbase: https://www.crunchbase.com/organization/usi
           - item:
+            name: "Valency"
+            homepage_url: "https://valency.io"
+            logo: "valency-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/valency-systems
+          - item:
             name: VeriSign, Inc.
             homepage_url: https://www.verisign.com/
             logo: verisign-inc.svg
             crunchbase: https://www.crunchbase.com/organization/verisign
+          - item:
+            name: "VirtusLab"
+            homepage_url: "https://virtuslab.com"
+            logo: "virtuslab-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/virtuslab
           - item:
             name: Vstorm
             homepage_url: https://vstorm.co/
             logo: vstorm.svg
             crunchbase: https://www.crunchbase.com/organization/vstorm
           - item:
+            name: "warblecloud"
+            homepage_url: "https://warblecloud.com"
+            logo: "warblecloud-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/warblecloud-llc
+          - item:
+            name: "WebPros International GmbH"
+            homepage_url: "https://webpros.com"
+            logo: "webpros-international-gmbh-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/webpros
+          - item:
             name: WorkOS
             homepage_url: https://workos.com/
             logo: workos.svg
             crunchbase: https://www.crunchbase.com/organization/workos
           - item:
+            name: "Xerg"
+            homepage_url: "https://xerg.ai"
+            logo: "xerg-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/xerg
+          - item:
             name: XTrace
             homepage_url: https://xtrace.io/
             logo: xtrace.svg
+            crunchbase: https://www.crunchbase.com/organization/xtrace
           - item:
             name: Yaala Labs
             homepage_url: https://yaalalabs.com/
             logo: yaala-labs.svg
+            crunchbase: https://www.crunchbase.com/organization/yaala-labs
           - item:
             name: Yasp.ai
             homepage_url: https://yasp.ai/
             logo: yasp-ai.svg
+            crunchbase: https://www.crunchbase.com/organization/yasp
+          - item:
+            name: "YugabyteDB, Inc"
+            homepage_url: "https://yugabyte.com"
+            logo: "yugabytedb-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/yugabyte
+          - item:
+            name: "Zafin Labs Americas Inc."
+            homepage_url: "https://zafin.com"
+            logo: "zafin-labs-americas-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/zafin
           - item:
             name: Zapier
             homepage_url: https://zapier.com/
@@ -815,36 +1246,179 @@ categories:
             logo: zed.svg
             crunchbase: https://www.crunchbase.com/organization/zed
           - item:
-            name: ZeroClick Inc
-            homepage_url: https://zeroclick.ai/
-            logo: zeroclick-inc.svg
-            crunchbase: https://www.crunchbase.com/organization/zeroclick
+            name: "Zenity Ltd"
+            homepage_url: "https://zenity.io"
+            logo: "zenity-ltd-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/zenity
+          # Active members without a landscape logo; confirm publication before enabling.
+          # - item:
+          #   name: ".au Domain Administration Ltd."
+          # - item:
+          #   name: "Accr8"
+          # - item:
+          #   name: "AgentCat, Inc."
+          # - item:
+          #   name: "Agentic Data Intelligence SA"
+          # - item:
+          #   name: "Choreo Labs"
+          # - item:
+          #   name: "Contoro Robotics"
+          # - item:
+          #   name: "Known Systems AI, Inc."
+          # - item:
+          #   name: "MCP Manager by Usercentrics"
+          # - item:
+          #   name: "MCPJam"
+          # - item:
+          #   name: "Moyai"
+          # - item:
+          #   name: "openagents"
+          # - item:
+          #   name: "Qodo"
+          # - item:
+          #   name: "Revenium"
+          # - item:
+          #   name: "Sapiom - Powering the AI agent economy"
+          # - item:
+          #   name: "Shanghai Droi Technology Co., Ltd."
       - name: Associate
         items:
+          - item:
+            name: "Adams Career Academy Assoc."
+            homepage_url: "https://adamscareeracademy.org"
+            logo: "adams-career-academy-assoc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/adams-career-academy-associated-inc
+          - item:
+            name: "Apex Fusion Foundation"
+            homepage_url: "https://foundation.apexfusion.org"
+            logo: "apex-fusion-foundation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/apex-fusion
+          - item:
+            name: "Astron  SkillHub"
+            homepage_url: "https://astron-skillhub.org"
+            logo: "astron-skillhub-member.svg"
+          - item:
+            name: "Cable Television Laboratories Inc."
+            homepage_url: "https://cablelabs.com"
+            logo: "cable-television-laboratories-inc-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/cablelabs
+          - item:
+            name: "Center for Democracy & Technology"
+            homepage_url: "https://cdt.org"
+            logo: "center-for-democracy-technology-member.svg"
+          - item:
+            name: "Concordia University"
+            crunchbase: https://www.crunchbase.com/organization/concordia-university
+            homepage_url: "https://concordia.ca"
+            logo: "concordia-university-member.svg"
           - item:
             name: Consumer Reports, Inc.
             homepage_url: https://www.consumerreports.org/
             logo: consumer-reports-inc.svg
             crunchbase: https://www.crunchbase.com/organization/consumer-reports
           - item:
+            name: "CSNP"
+            homepage_url: "https://csnp.org"
+            logo: "csnp-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/cybersecurity-nonprofit
+          - item:
             name: Drexel University
             homepage_url: https://drexel.edu/
             logo: drexel-university.svg
             crunchbase: https://www.crunchbase.com/organization/drexel-university
           - item:
+            name: "Electronics and Telecommunications Research Institute"
+            homepage_url: "https://etri.re.kr"
+            logo: "electronics-and-telecommunications-research-institute-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/etri
+          - item:
+            name: "Georgia Tech Applied Research Corporation"
+            homepage_url: "https://gtrc.gatech.edu"
+            logo: "georgia-tech-applied-research-corporation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/georgia-tech-research-corporation
+          - item:
+            name: Industrial Technology Research Institute (ITRI)
+            homepage_url: https://www.itri.org.tw/
+            logo: industrial-technology-research-institute.svg
+            crunchbase: https://www.crunchbase.com/organization/taiwan-industrial-technology-research-institute
+          - item:
+            name: "L'Autre Intelligence & Nous"
+            homepage_url: "https://lautreintelligence.com"
+            logo: "l-autre-intelligence-nous-member.svg"
+          - item:
+            name: "Lancaster University"
+            homepage_url: "https://lancaster.ac.uk"
+            logo: "lancaster-university-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/lancaster-university
+          - item:
+            name: "libp2p"
+            homepage_url: "https://libp2p.io"
+            logo: "libp2p-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/libp2p
+          - item:
+            name: "LightSeek Foundation"
+            homepage_url: "https://lightseek.org"
+            logo: "lightseek-foundation-member.svg"
+          - item:
+            name: "Mozilla.org"
+            homepage_url: "https://mozilla.org"
+            logo: "mozilla-org-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mozilla
+          - item:
+            name: "MR Kloud Foundation Ltd"
+            homepage_url: "https://mrkooudfoundation.org"
+            logo: "mr-kloud-foundation-ltd-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mr-kloud-foundation-ltd
+          - item:
             name: National Sun Yat-sen University
             homepage_url: https://www.nsysu.edu.tw/
             logo: national-sun-yat-sen-university.svg
+            crunchbase: https://www.crunchbase.com/organization/national-sun-yat-sen-university
+          - item:
+            name: "NC State University"
+            homepage_url: "https://ncsu.edu"
+            logo: "nc-state-university-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/north-carolina-state-university
           - item:
             name: NCUK
             homepage_url: https://www.ncuk.ac.uk/
             logo: ncuk.svg
             crunchbase: https://www.crunchbase.com/organization/ncuk
           - item:
+            name: "NIST"
+            homepage_url: "https://nist.gov"
+            logo: "nist-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nist
+          - item:
+            name: "NSW Government"
+            homepage_url: "https://nsw.gov.au"
+            logo: "nsw-government-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/nsw-government
+          - item:
+            name: "OMA3"
+            homepage_url: "https://oma3.org"
+            logo: "oma3-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/oma3
+          - item:
             name: Pacific Northwest National Laboratory
             homepage_url: https://www.pnnl.gov/
             logo: pacific-northwest-national-laboratory.svg
             crunchbase: https://www.crunchbase.com/organization/pacific-northwest-national-laboratory
+          - item:
+            name: "Queen Arwa University"
+            homepage_url: "https://qau.edu.ye"
+            logo: "queen-arwa-university-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/queen-arwa-university
+          - item:
+            name: "Rust Foundation"
+            homepage_url: "https://rustfoundation.org"
+            logo: "rust-foundation-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/rust-foundation
+          - item:
+            name: "Sage Bionetworks"
+            crunchbase: https://www.crunchbase.com/organization/sage-bionetworks
+            homepage_url: "https://sagebionetworks.org"
+            logo: "sage-bionetworks-member.svg"
           - item:
             name: San Jose State University
             homepage_url: https://www.sjsu.edu/
@@ -856,14 +1430,100 @@ categories:
             logo: sandia-national-laboratories.svg
             crunchbase: https://www.crunchbase.com/organization/sandia-national-laboratories
           - item:
+            name: "SLAC National Accelerator Lab"
+            homepage_url: "https://slac.stanford.edu"
+            logo: "slac-national-accelerator-lab-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/slac-national-accelerator-laboratory
+          - item:
+            name: "Stanford University"
+            homepage_url: "https://stanford.edu"
+            logo: "stanford-university-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/stanford-university
+          - item:
+            name: "Technology For Development Nepal"
+            homepage_url: "https://t4dnepal.org.np"
+            logo: "technology-for-development-nepal-member.svg"
+          - item:
+            name: "The Agentic State"
+            homepage_url: "https://agenticstate.org"
+            logo: "the-agentic-state-member.svg"
+          - item:
+            name: "The Bank of Korea"
+            homepage_url: "https://bok.or.kr"
+            logo: "the-bank-of-korea-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/bank-of-korea
+          - item:
+            name: The Chinese University of Hong Kong
+            homepage_url: https://www.ie.cuhk.edu.hk/
+            logo: chinese-university-of-hong-kong.svg
+            crunchbase: https://www.crunchbase.com/organization/chinese-university-of-hong-kong
+          - item:
+            name: "The European Organization for Nuclear Research"
+            homepage_url: "https://cern.ch"
+            logo: "the-european-organization-for-nuclear-research-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/cern
+          - item:
+            name: "The Mifos Initiative"
+            homepage_url: "https://mifos.org"
+            logo: "the-mifos-initiative-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/mifos-initiative
+          - item:
             name: The Pennsylvania State University
             homepage_url: https://www.psu.edu/
             logo: pennsylvania-state-university.svg
             crunchbase: https://www.crunchbase.com/organization/the-pennsylvania-state-university
           - item:
+            name: "The VettID Project"
+            homepage_url: "https://vettid.org"
+            logo: "the-vettid-project-member.svg"
+          - item:
+            name: "TrustLayer Foundation"
+            homepage_url: "https://trustlayer.foundation"
+            logo: "trustlayer-foundation-member.svg"
+          - item:
+            name: "unesp"
+            homepage_url: "https://unesp.br"
+            logo: "unesp-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/unesp-faculdade-de-engenharia-de-guaratinguet%C3%A1
+          - item:
             name: UnGovr
             homepage_url: https://ungovr.org/
             logo: ungovr.svg
+            crunchbase: https://www.crunchbase.com/organization/ungovr
+          - item:
+            name: "University of Washington"
+            homepage_url: "https://uw.edu"
+            logo: "university-of-washington-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/university-of-washington
+          - item:
+            name: "Université du Québec à Trois-Rivières"
+            homepage_url: "https://www.uqtr.ca/"
+            logo: "universite-du-quebec-a-trois-rivieres-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/universit-du-qu-bec-trois-rivi-res
+          - item:
+            name: "US Army"
+            homepage_url: "https://army.mil"
+            logo: "us-army-member.svg"
+            crunchbase: https://www.crunchbase.com/organization/us-army
+          - item:
+            name: "臺灣區塊鏈愛好者協會 (Taiwan Association for Blockchain Ecosystem Innovation, TABEI)"
+            homepage_url: "https://chain.tw"
+            logo: "taiwan-association-for-blockchain-ecosystem-innovation-tabei-member.svg"
+          # Active members without a landscape logo; confirm publication before enabling.
+          # - item:
+          #   name: "3 Percent Club"
+          # - item:
+          #   name: "Commerce Operations Foundation"
+          # - item:
+          #   name: "Indira University"
+          # - item:
+          #   name: "Soundboard"
+          # - item:
+          #   name: "THE GEOSTRATA"
+          # - item:
+          #   name: "The UOR Foundation"
+          # - item:
+          #   name: "Tyche Institute"
   - name: Agentic AI Momentum Watchlist
     subcategories:
       - name: Gateway & Control Plane
