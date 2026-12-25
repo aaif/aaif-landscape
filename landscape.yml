@@ -2606,6 +2606,12 @@ categories:
             repo_url: https://github.com/sierra-research/tau2-bench
             description: "τ²-bench: A benchmark for evaluating AI agents on dynamic tool-agent-user interactions across real-world domains, from Sierra Research."
           - item:
+            name: TeaQL
+            homepage_url: https://teaql.io/
+            logo: teaql.svg
+            repo_url: https://github.com/teaql/teaql-agent-kit
+            description: "TeaQL Agent Kit guides coding agents through validating domain models, generating typed APIs, and testing business applications."
+          - item:
             name: Warp
             homepage_url: https://www.warp.dev/
             logo: denver-technologies-warp.svg
