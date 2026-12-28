@@ -584,6 +584,7 @@ categories:
             homepage_url: "https://deepgram.com"
             logo: "deepgram-member.svg"
             crunchbase: https://www.crunchbase.com/organization/deepgram
+            description: "Deepgram is bringing the world’s most natural interface—voice—to the technology we use every day."
           - item:
             name: "Dell Technologies"
             homepage_url: "https://delltechnologies.com"
