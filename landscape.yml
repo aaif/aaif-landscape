@@ -2474,6 +2474,12 @@ categories:
             repo_url: https://github.com/langfuse/langfuse
             description: "Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more. YC W23"
           - item:
+            name: LangWatch
+            homepage_url: https://github.com/langwatch/langwatch
+            logo: langwatch.svg
+            repo_url: https://github.com/langwatch/langwatch
+            description: "Open source platform to trace, evaluate and test LLM applications and AI agents. Works with OpenTelemetry and can be self-hosted."
+          - item:
             name: Local Deep Research
             homepage_url: https://github.com/LearningCircuit/local-deep-research
             logo: local-deep-research.png
